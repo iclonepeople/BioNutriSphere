@@ -33,11 +33,11 @@
   --color-error-container: #FFDAD6;
   --color-on-error-container: #410002;
 
-  --font-display: var(--font-manrope), sans-serif;
-  --font-headline: var(--font-manrope), sans-serif;
-  --font-title: var(--font-manrope), sans-serif;
-  --font-body: var(--font-dm-sans), sans-serif;
-  --font-label: var(--font-dm-sans), sans-serif;
+  --font-display: 'Manrope', sans-serif;
+  --font-headline: 'Manrope', sans-serif;
+  --font-title: 'Manrope', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+  --font-label: 'DM Sans', sans-serif;
 
   --ease-micro: cubic-bezier(0.2, 0, 0, 1);
   --ease-component: cubic-bezier(0.2, 0, 0, 1);

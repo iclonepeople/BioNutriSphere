@@ -1,22 +1,23 @@
 import type { Metadata } from 'next';
-import { Manrope, DM_Sans } from 'next/font/google';
+import '@fontsource/manrope/500.css';
+import '@fontsource/manrope/600.css';
+import '@fontsource/manrope/700.css';
+import '@fontsource/dm-sans/400.css';
+import '@fontsource/dm-sans/500.css';
+import '@fontsource/dm-sans/600.css';
 import './globals.css';
 
-const manrope = Manrope({
-  subsets: ['latin'],
-  weight: ['500', '600', '700'],
-  variable: '--font-manrope',
-  display: 'swap',
-});
-
-const dmSans = DM_Sans({
-  subsets: ['latin'],
-  weight: ['400', '500', '600'],
-  variable: '--font-dm-sans',
-  display: 'swap',
-});
+const siteUrl =
+  process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : process.env.VERCEL_URL
+      ? `https://${process.env.VERCEL_URL}`
+      : process.env.APP_URL?.startsWith('http')
+        ? process.env.APP_URL
+        : undefined;
 
 export const metadata: Metadata = {
+  ...(siteUrl ? { metadataBase: new URL(siteUrl) } : {}),
   title: 'BioNutriSphere — Learn. Explore. Grow. | Life Science Education',
   description:
     'Explore practical, career-focused learning in Biotechnology, Food Science, Microbiology, Bioinformatics, and allied Life Sciences through structured courses and educational programs.',
@@ -40,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${manrope.variable} ${dmSans.variable} scroll-smooth`}>
+    <html lang="en" className="scroll-smooth">
       <body
         suppressHydrationWarning
         className="bg-surface text-on-surface font-body antialiased selection:bg-sage-green selection:text-deep-navy"
