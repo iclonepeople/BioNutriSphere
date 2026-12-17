@@ -1,0 +1,1154 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BioNutriSphere — Learn. Explore. Grow. | Life Science Education</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="04cce210c25a0edc===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'deep-navy': '#102A43',
+        'on-deep-navy': '#FFFFFF',
+        'forest-green': '#176B52',
+        'on-forest-green': '#FFFFFF',
+        'warm-ivory': '#F8F9F5',
+        'pure-white': '#FFFFFF',
+        'dark-charcoal': '#172522',
+        'sage-green': '#DDE9E2',
+        'on-sage-green': '#172522',
+        'primary': '#102A43',
+        'on-primary': '#FFFFFF',
+        'secondary': '#176B52',
+        'on-secondary': '#FFFFFF',
+        'surface': '#F8F9F5',
+        'on-surface': '#172522',
+        'surface-container': '#FFFFFF',
+        'on-surface-container': '#172522',
+        'surface-muted': '#DDE9E2',
+        'on-surface-muted': '#172522',
+        'on-surface-variant': '#3E4944',
+        'outline': '#6E7A74',
+        'outline-variant': '#BDC9C3',
+        'primary-tint': '#E9F1FF',
+        'on-primary-tint': '#011D35',
+        'secondary-tint': '#E8F4EC',
+        'on-secondary-tint': '#002116',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#410002',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '10px',
+        'lg': '12px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        '3xl': '64px',
+        '4xl': '96px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'title': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.75px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md-mobile': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['13px', { lineHeight: '18px', letterSpacing: '0.15px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'micro': '180ms',
+        'component': '300ms',
+        'section-reveal': '450ms',
+      },
+      transitionDelay: {
+        'micro': '0ms',
+        'component': '0ms',
+        'section-reveal': '0ms',
+      },
+      transitionTimingFunction: {
+        'micro': 'cubic-bezier(0.2, 0, 0, 1)',
+        'component': 'cubic-bezier(0.2, 0, 0, 1)',
+        'section-reveal': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&amp;family=Manrope:wght@500;600&amp;display=swap" rel="stylesheet">
+  <style>
+    [hidden] { display: none !important; }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-sage-green selection:text-deep-navy">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Sticky Navigation Header -->
+    <header class="sticky top-0 z-40 bg-surface-container border-b border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-xl h-20 flex items-center justify-between gap-lg">
+        <!-- Brand Logo & Wordmark -->
+        <a href="#top" class="flex items-center gap-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded-sm">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+            <rect width="32" height="32" rx="8" fill="#102A43"></rect>
+            <path d="M16 7C11.5817 7 8 10.5817 8 15C8 19.4183 11.5817 23 16 23C20.4183 23 24 19.4183 24 15" stroke="#DDE9E2" stroke-width="1.75" stroke-linecap="round"></path>
+            <path d="M16 10.5C18.4853 10.5 20.5 12.5147 20.5 15C20.5 17.4853 18.4853 19.5 16 19.5C13.5147 19.5 11.5 17.4853 11.5 15C11.5 12.5147 13.5147 10.5 16 10.5Z" stroke="#176B52" stroke-width="2"></path>
+            <circle cx="23" cy="9" r="2" fill="#DDE9E2"></circle>
+          </svg>
+          <div class="flex flex-col">
+            <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy leading-none">BioNutriSphere</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant leading-none mt-1">Learn. Explore. Grow.</span>
+          </div>
+        </a>
+
+        <!-- Center Navigation -->
+        <nav aria-label="Primary navigation" class="flex items-center gap-lg">
+          <a href="#top" class="font-label text-label-lg text-deep-navy border-b-2 border-forest-green py-1">Home</a>
+          <a href="#about" class="font-label text-label-lg text-on-surface-variant hover:text-deep-navy transition-colors duration-micro py-1">About</a>
+
+          <!-- Accessible Dropdown Menu for Courses -->
+          <div class="relative">
+            <button id="courses-menu-btn" type="button" aria-expanded="false" aria-controls="courses-dropdown" class="inline-flex items-center gap-xs font-label text-label-lg text-on-surface-variant hover:text-deep-navy transition-colors duration-micro py-1 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded-sm">
+              <span>Courses</span>
+              <svg class="w-4 h-4 transition-transform duration-micro" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+            </button>
+            <div id="courses-dropdown" hidden class="absolute left-0 top-full mt-sm w-64 bg-surface-container border border-outline-variant rounded-lg p-sm shadow-sm z-50">
+              <a href="#disciplines" class="block px-md py-sm rounded-sm font-label text-label-md text-deep-navy hover:bg-surface transition-colors duration-micro">All Learning Disciplines</a>
+              <a href="#featured-courses" class="block px-md py-sm rounded-sm font-label text-label-md text-deep-navy hover:bg-surface transition-colors duration-micro">Featured Sample Courses</a>
+              <a href="#learning-journey" class="block px-md py-sm rounded-sm font-label text-label-md text-deep-navy hover:bg-surface transition-colors duration-micro">Learning Structure</a>
+            </div>
+          </div>
+
+          <a href="#workshops" class="font-label text-label-lg text-on-surface-variant hover:text-deep-navy transition-colors duration-micro py-1">Workshops</a>
+          <a href="#resources" class="font-label text-label-lg text-on-surface-variant hover:text-deep-navy transition-colors duration-micro py-1">Resources</a>
+          <a href="#verify-certificate" class="font-label text-label-lg text-on-surface-variant hover:text-deep-navy transition-colors duration-micro py-1">Verify Certificate</a>
+        </nav>
+
+        <!-- Right Actions -->
+        <div class="flex items-center gap-sm">
+          <a href="#signin" data-component-id="button-tertiary" data-component-type="button" data-component-variant="tertiary" class="inline-flex items-center justify-center px-md py-2.5 bg-transparent text-deep-navy rounded hover:bg-sage-green focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Sign In</span>
+          </a>
+          <a href="#featured-courses" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-2.5 bg-forest-green text-on-forest-green rounded border border-forest-green hover:bg-deep-navy hover:border-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy focus-visible:ring-offset-2 transition-colors duration-micro">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Courses</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="flex-1">
+
+      <!-- Section A: Editorial Split-Layout Hero -->
+      <section class="bg-surface border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl grid grid-cols-12 gap-xl items-center">
+          <!-- Left Column -->
+          <div class="col-span-6 flex flex-col gap-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+              LIFE SCIENCE EDUCATION &amp; SKILL DEVELOPMENT
+            </span>
+            <h1 data-design-text-token="display-lg" class="font-headline text-display-lg text-deep-navy text-balance">
+              Building Knowledge. Developing Skills. Shaping Scientific Careers.
+            </h1>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-on-surface-variant text-pretty max-w-xl">
+              Explore practical, career-focused learning in Biotechnology, Food Science, Microbiology, Bioinformatics, and allied Life Sciences through structured courses and educational programs.
+            </p>
+            <div class="flex flex-wrap items-center gap-md pt-sm">
+              <a href="#featured-courses" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-sm px-lg py-3 bg-forest-green text-on-forest-green rounded border border-forest-green hover:bg-deep-navy hover:border-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy focus-visible:ring-offset-2 transition-colors duration-micro">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Courses</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+              <a href="#about" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-lg py-3 bg-surface-container text-deep-navy rounded border border-outline-variant hover:border-deep-navy hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy focus-visible:ring-offset-2 transition-colors duration-micro">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Discover BioNutriSphere</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Column: Documentary Laboratory Photography -->
+          <div class="col-span-6">
+            <figure class="bg-surface-container border border-outline-variant rounded-lg p-sm">
+              <div class="overflow-hidden rounded">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBTT7Z_nnXjl1N_d2RONtsRpO3vFzbx0bpSEgTzrMh-xwZ52VotjIcatLjHk7hmpBq6r9_juyhnb4yKkd4VNyiaO0PIxTuFpRxxGBHK6eUO9QyaZyQcYbjLBIboNHtcVaI1kA3W88A9NPXP--TLL9tnbbknocte3MRuN4cmmApF464OUW288K0U-YONzfT8g_qy9n2xCwHqTWYrELNHw-lP-Vsb35a0xCjgjoxWi19mdH7uA3SbGfqgD2dsyQ" alt="Indian university life science students collaborating at a laboratory bench with a microscope and glassware" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="a5613529fdcde423===../../images/hero_students_lab.jpg">
+              </div>
+              <figcaption class="px-sm pt-sm pb-xs flex items-center justify-between gap-md">
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Collaborative laboratory practice across core life science disciplines.
+                </span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant shrink-0">
+                  Illustrative photography
+                </span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section B: Explore Learning Disciplines -->
+      <section id="disciplines" class="bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl flex flex-col gap-2xl">
+          <div class="grid grid-cols-12 gap-lg items-end">
+            <div class="col-span-7 flex flex-col gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+                Academic Disciplines
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+                Find Your Field of Interest
+              </h2>
+            </div>
+            <div class="col-span-5">
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                Structured learning pathways designed to connect university fundamentals with applied laboratory and computational workflows.
+              </p>
+            </div>
+          </div>
+
+          <!-- 6-Discipline Index Grid (2x3 restrained horizontal rows) -->
+          <div class="grid grid-cols-3 gap-lg">
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-secondary-tint text-forest-green flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 15c6.667-6 13.333 0 20-6"></path><path d="M9 22c1.798-1.998 2.518-3.995 2.807-5.993"></path><path d="M15 2c-1.798 1.998-2.518 3.995-2.807 5.993"></path><path d="m17 6-2.5-2.5"></path><path d="m14 8-1-1"></path><path d="m7 18 2.5 2.5"></path><path d="m3.5 14.5.5.5"></path><path d="m20 9 .5.5"></path><path d="m6.5 12.5 1 1"></path><path d="m16.5 10.5 1 1"></path><path d="m10 16 1.5 1.5"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Biotechnology</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Molecular biology, recombinant DNA techniques, and bioprocess fundamentals.
+                </p>
+              </div>
+            </a>
+
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-secondary-tint text-forest-green flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 2v7.31"></path><path d="M14 9.3V1.99"></path><path d="M8.5 2h7"></path><path d="M14 9.3a6.5 6.5 0 1 1-4 0"></path><path d="M5.52 16h12.96"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Food Science &amp; Technology</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Food safety systems, HACCP, preservation chemistry, and quality assurance.
+                </p>
+              </div>
+            </a>
+
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-secondary-tint text-forest-green flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 18h8"></path><path d="M3 22h18"></path><path d="M14 22a7 7 0 1 0 0-14h-1"></path><path d="M9 14h2"></path><path d="M9 12a2 2 0 0 1-2-2V6h6v4a2 2 0 0 1-2 2Z"></path><path d="M12 6V3a1 1 0 0 0-1-1H9a1 1 0 0 0-1 1v3"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Microbiology</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Aseptic handling, microbial characterization, and diagnostic culture workflows.
+                </p>
+              </div>
+            </a>
+
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-primary-tint text-deep-navy flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"></rect><rect x="9" y="9" width="6" height="6"></rect><path d="M15 2v2"></path><path d="M15 20v2"></path><path d="M2 15h2"></path><path d="M2 9h2"></path><path d="M20 15h2"></path><path d="M20 9h2"></path><path d="M9 2v2"></path><path d="M9 20v2"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Bioinformatics</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Sequence alignment, biological databases, and computational genomics tools.
+                </p>
+              </div>
+            </a>
+
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-primary-tint text-deep-navy flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m10.5 20.5 10-10a4.95 4.95 0 1 0-7-7l-10 10a4.95 4.95 0 1 0 7 7Z"></path><path d="m8.5 8.5 7 7"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Pharmaceutical Sciences</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Formulation principles, regulatory documentation, and analytical quality control.
+                </p>
+              </div>
+            </a>
+
+            <a href="#featured-courses" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface border border-outline-variant rounded-lg p-lg flex items-start gap-md hover:border-deep-navy hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+              <div class="w-10 h-10 rounded bg-primary-tint text-deep-navy flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"></path><path d="M18 17V9"></path><path d="M13 17V5"></path><path d="M8 17v-3"></path></svg>
+              </div>
+              <div class="flex flex-col gap-xs flex-1">
+                <div class="flex items-center justify-between gap-sm">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Data Analysis &amp; Research Skills</h3>
+                  <svg class="w-4 h-4 text-on-surface-variant group-hover:text-deep-navy shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 7h10v10"></path><path d="M7 17 17 7"></path></svg>
+                </div>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Experimental design, statistical analysis in Excel, and scientific reporting.
+                </p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section C: Featured Courses -->
+      <section id="featured-courses" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl flex flex-col gap-2xl">
+          <div class="flex items-end justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+                Sample Course Catalog
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+                Build Skills That Matter
+              </h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-2xl">
+                Representative sample courses illustrating our curriculum structure, learning formats, and assessment standards while full cohorts are finalized.
+              </p>
+            </div>
+            <a href="#featured-courses" class="inline-flex items-center gap-xs font-label text-label-lg text-forest-green hover:text-deep-navy transition-colors duration-micro shrink-0">
+              <span data-design-text-token="label-lg">View All Courses</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+
+          <!-- 2x2 Editorial Course Grid -->
+          <div class="grid grid-cols-2 gap-xl items-stretch">
+            <!-- Course 1 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-video w-full overflow-hidden bg-sage-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD1y1gbVOxsRZNTMnsrheJFF7LMirOdaRUA06vtaIaqNieSAZlOmjzRZXUFUmBJExatO7P19BX0fCQT0ocivPLRaXTh7RDO0b5OaKVJQlwYU6h0g2nCZmoQ0g8EqS_mpxhomdKwYIzDTNzhqq-RKfbmyA2r8-DFAWXMHTnjJdUmCnJHYR02sS71dB_8DaXyAp9FYEL2H7Mv0UAwGeKP_1cjWZhQsdC-O4nJN8BAoXnEIU7u2xMbcCp3oBj61ms" alt="Food science quality testing laboratory bench with sample flasks and analytical balance" class="w-full h-full object-cover" data-stitch-original-src="fe1f330b62b6d2d2===../../images/course_food_safety.jpg">
+              </div>
+              <div class="p-lg flex flex-col justify-between gap-lg flex-1">
+                <div class="flex flex-col gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Food Science &amp; Technology</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Course</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                    Fundamentals of Food Safety &amp; Quality Management
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Examine hazard analysis, critical control points (HACCP), hygiene protocols, and documentation practices used in modern food quality laboratories.
+                  </p>
+                </div>
+                <div class="flex flex-col gap-md">
+                  <dl class="grid grid-cols-2 gap-y-sm gap-x-md pt-md border-t border-outline-variant text-body-sm">
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">6 Weeks</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h.01"></path><path d="M7 20v-4"></path><path d="M12 20v-8"></path><path d="M17 20V8"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Foundational</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Self-Paced + Case Study</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-forest-green">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Certificate Eligible</span>
+                    </div>
+                  </dl>
+                  <footer class="pt-sm">
+                    <a href="#featured-courses" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-md py-2.5 bg-surface-container text-deep-navy rounded border border-outline-variant hover:border-deep-navy hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg">View Course</span>
+                    </a>
+                  </footer>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 2 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-video w-full overflow-hidden bg-sage-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD11NQhZ73kn7yHZeF3Qk-4dj-l-2vGFvxmA9XjJ90NBedVhj2eNLhk8bsNCYQejj07v-WnfLKbe5mbgrSk2kv-LkNjaqjPlJQTWSM3SvITVVOP0g3RI0XF7UzV8oeZIOwF9V5J1sEdTxf5UHy1B5mB0OhTz1tkPiF8Aau7GH5sUdW1khrVGrMpkhyNK5x0miPAwB1cgKb6zMM2YjY4_80FAPsys4atWgfd1tyLGROR-NZhpeP30YU6pwKCiszurQo" alt="University student analyzing biological sequence data on a laptop in a quiet study space" class="w-full h-full object-cover" data-stitch-original-src="afe71e4bad263112===../../images/course_bioinformatics.jpg">
+              </div>
+              <div class="p-lg flex flex-col justify-between gap-lg flex-1">
+                <div class="flex flex-col gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Bioinformatics</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Course</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                    Introduction to Bioinformatics
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Navigate biological sequence databases, perform pairwise and multiple alignments, and interpret protein structure records for research projects.
+                  </p>
+                </div>
+                <div class="flex flex-col gap-md">
+                  <dl class="grid grid-cols-2 gap-y-sm gap-x-md pt-md border-t border-outline-variant text-body-sm">
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">5 Weeks</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h.01"></path><path d="M7 20v-4"></path><path d="M12 20v-8"></path><path d="M17 20V8"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Beginner</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Guided Exercises</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-forest-green">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Certificate Eligible</span>
+                    </div>
+                  </dl>
+                  <footer class="pt-sm">
+                    <a href="#featured-courses" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-md py-2.5 bg-surface-container text-deep-navy rounded border border-outline-variant hover:border-deep-navy hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg">View Course</span>
+                    </a>
+                  </footer>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 3 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-video w-full overflow-hidden bg-sage-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrB9YWAoMpJ7ISs0JgzX4Mbbo6ilEgwh3XLg6-_SEV_8aJqCEcl6OK7jyudCQWNprpPVM-fsbjW_VJGY5JTJ2296NNmCWdsjBR2Z0qm4s20sJ7-jHUqNqru-h7ipEg9GZPiclPSHfERIz0LBabsmjqdpLMV_Lmn8vudaH_XuWLUVZtS_1YT8CVn5PzGwgb0LkL8YsYofBpcuEVHXLsjlfynh75bSIxIru_QHrPVkneiNJ0SIYiaIIW4FRyFlNtStUUYEJ5g" alt="Gloved hands using a micropipette with microcentrifuge tubes in a molecular biology laboratory" class="w-full h-full object-cover" data-stitch-original-src="95fee6c7906ee3ca===../../images/course_molecular_biology.jpg">
+              </div>
+              <div class="p-lg flex flex-col justify-between gap-lg flex-1">
+                <div class="flex flex-col gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Biotechnology</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Course</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                    Molecular Biology Essentials
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Build clarity on nucleic acid extraction, PCR assay design, gel electrophoresis interpretation, and reproducible laboratory documentation.
+                  </p>
+                </div>
+                <div class="flex flex-col gap-md">
+                  <dl class="grid grid-cols-2 gap-y-sm gap-x-md pt-md border-t border-outline-variant text-body-sm">
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">8 Weeks</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h.01"></path><path d="M7 20v-4"></path><path d="M12 20v-8"></path><path d="M17 20V8"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Intermediate</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Modular + Assessment</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-forest-green">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Certificate Eligible</span>
+                    </div>
+                  </dl>
+                  <footer class="pt-sm">
+                    <a href="#featured-courses" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-md py-2.5 bg-surface-container text-deep-navy rounded border border-outline-variant hover:border-deep-navy hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg">View Course</span>
+                    </a>
+                  </footer>
+                </div>
+              </div>
+            </article>
+
+            <!-- Course 4 -->
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col h-full">
+              <div class="aspect-video w-full overflow-hidden bg-sage-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSFs4RvTFfXoQtTH432osj1ikq4fQqYKRiqXJmgjforSHf96LB7U9j8jf1XuTgNvQ0uUp_vmLBCKwfL4CkyXRdJBmm5DXtqu9YCK1PMOntQsxu4Wa1urEmqc08ppHwYQLpWLsgEACsw5WQo9Oa78SNyhd90InA63aZ4SB_D8Ud084HNlWfk7sheNW_R71i1BpX9R8ar4_5a7DCIbCIApsfIMXbWw6ZusJyoQNTTP88f0Fd48RV_6QiN0f4EjNZ" alt="Academic desk with a laptop displaying structured experimental data tables beside a bound lab notebook" class="w-full h-full object-cover" data-stitch-original-src="b1cbe218d3efa512===../../images/course_data_analysis.jpg">
+              </div>
+              <div class="p-lg flex flex-col justify-between gap-lg flex-1">
+                <div class="flex flex-col gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Data Analysis &amp; Research Skills</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Course</span>
+                  </div>
+                  <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                    Research Data Analysis with Excel
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-pretty">
+                    Organize raw experimental observations, calculate descriptive statistics, run t-tests and ANOVA, and prepare publication-ready figures.
+                  </p>
+                </div>
+                <div class="flex flex-col gap-md">
+                  <dl class="grid grid-cols-2 gap-y-sm gap-x-md pt-md border-t border-outline-variant text-body-sm">
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">4 Weeks</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 20h.01"></path><path d="M7 20v-4"></path><path d="M12 20v-8"></path><path d="M17 20V8"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Beginner</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-on-surface-variant">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Practical Datasets</span>
+                    </div>
+                    <div class="flex items-center gap-xs text-forest-green">
+                      <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                      <span data-design-text-token="label-md" class="font-label text-label-md">Certificate Eligible</span>
+                    </div>
+                  </dl>
+                  <footer class="pt-sm">
+                    <a href="#featured-courses" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-sm px-md py-2.5 bg-surface-container text-deep-navy rounded border border-outline-variant hover:border-deep-navy hover:bg-surface focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+                      <span data-design-text-token="label-lg" class="font-label text-label-lg">View Course</span>
+                    </a>
+                  </footer>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section D: About BioNutriSphere -->
+      <section id="about" class="bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl grid grid-cols-12 gap-2xl items-center">
+          <div class="col-span-6">
+            <figure class="bg-surface border border-outline-variant rounded-lg p-sm">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfIUXGvQ_vNLcgoQs9RWKq_dPseCvSqpos3SwUG-KQiWQbjOXHDlQgF7XG_py7nJpKOi4iWOhG-C8rSNGuatnSoY8eo7vDDoFxzQiyB0dRQVtF3r7LCKYQTCmlROJSkXV6NWcVhABzIcLWuDd6p4Gz_DozsCpiPCQNoC0nkRdxWhAKl2OFatUPItgh5ejHCFgGlKk9IEYkowTRL6WSHDX43CCInoLsTkRXpYaIk25VY05e6GByNQPB7bOrQW3Vgai-Ik_f" alt="Indian graduate life science students discussing printed research protocols and lab notebooks" class="w-full aspect-[4/3] object-cover rounded" data-stitch-original-src="9a70f08425055d78===../../images/about_research_discussion.jpg">
+            </figure>
+          </div>
+          <div class="col-span-6 flex flex-col gap-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+              About BioNutriSphere
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy text-balance">
+              Bridging Academic Knowledge and Practical Skills
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              BioNutriSphere is an independent educational initiative built to make life science learning more accessible, practical, and career-oriented for university students, graduates, and early-career researchers.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+              Rather than abstract theory alone, our modules emphasize laboratory reasoning, quality documentation, analytical methods, and verifiable assessments that help learners prepare for real scientific roles.
+            </p>
+            <div class="pt-xs">
+              <a href="#about" class="inline-flex items-center gap-xs font-label text-label-lg text-forest-green hover:text-deep-navy transition-colors duration-micro">
+                <span data-design-text-token="label-lg">Learn More About Us</span>
+                <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section E: Learning Experience (Horizontal Journey on Desktop) -->
+      <section id="learning-journey" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl flex flex-col gap-2xl">
+          <div class="flex flex-col gap-sm max-w-2xl">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+              Learning Methodology
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+              A Structured Approach to Learning
+            </h2>
+          </div>
+
+          <div class="grid grid-cols-4 gap-lg relative">
+            <!-- Step 01 -->
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-lg flex flex-col gap-md">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-forest-green tabular-nums">01</span>
+                <div class="w-9 h-9 rounded bg-secondary-tint text-forest-green flex items-center justify-center">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"></circle><path d="m21 21-4.3-4.3"></path></svg>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Discover a Course</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Select a discipline and review clear prerequisites, syllabus modules, and learning outcomes before enrolling.
+              </p>
+            </div>
+
+            <!-- Step 02 -->
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-lg flex flex-col gap-md">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-forest-green tabular-nums">02</span>
+                <div class="w-9 h-9 rounded bg-secondary-tint text-forest-green flex items-center justify-center">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Learn Through Structured Content</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Work through sequenced lessons, scientific readings, and applied laboratory or dataset case studies.
+              </p>
+            </div>
+
+            <!-- Step 03 -->
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-lg flex flex-col gap-md">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-forest-green tabular-nums">03</span>
+                <div class="w-9 h-9 rounded bg-secondary-tint text-forest-green flex items-center justify-center">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Complete Your Assessment</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Demonstrate conceptual understanding and practical application through structured module assessments.
+              </p>
+            </div>
+
+            <!-- Step 04 -->
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-lg flex flex-col gap-md">
+              <div class="flex items-center justify-between gap-sm">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-forest-green tabular-nums">04</span>
+                <div class="w-9 h-9 rounded bg-secondary-tint text-forest-green flex items-center justify-center">
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg>
+                </div>
+              </div>
+              <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Earn Your Course Completion Certificate</h3>
+              <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                Receive a BioNutriSphere completion certificate with a unique Certificate ID verifiable online.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section F: Upcoming Workshops (Editorial Event Listing + Empty State Toggle) -->
+      <section id="workshops" class="bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl flex flex-col gap-xl">
+          <div class="flex items-end justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+                Live Sessions &amp; Seminars
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+                Upcoming Workshops
+              </h2>
+            </div>
+            <!-- Interactive State Switcher to preview scheduled vs empty state -->
+            <div class="inline-flex items-center bg-surface border border-outline-variant rounded p-xs gap-xs" role="tablist" aria-label="Workshop state view">
+              <button id="tab-workshops-scheduled" type="button" role="tab" aria-selected="true" class="px-md py-1.5 rounded-sm bg-surface-container text-deep-navy border border-outline-variant font-label text-label-md">
+                Sample Schedule
+              </button>
+              <button id="tab-workshops-empty" type="button" role="tab" aria-selected="false" class="px-md py-1.5 rounded-sm text-on-surface-variant hover:text-deep-navy font-label text-label-md">
+                Empty State
+              </button>
+            </div>
+          </div>
+
+          <!-- Scheduled Workshop Row -->
+          <div id="workshops-scheduled-panel" class="flex flex-col divide-y divide-outline-variant border border-outline-variant rounded-lg bg-surface">
+            <article class="p-lg grid grid-cols-12 gap-lg items-center">
+              <div class="col-span-3">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAI4T_OU9ug0cszd_n6TjH6CEgrq85MWLlRjdMKwrsnmQyTD_gRyZ4NZo2YuPazjcDAJ4gegUiIBF5pSyqsJBsVctau3yqvalAaYMbpx0cXPamytE1lxMK3gqt_vyjOhzQy_pbwswOKFV5RJlva4u3l6jgrIhbzI4xlBC179UZUZ9DK9SctI-3tRyqk9lPmnVjEwRXymhuQyR557C8f8yGIC9kSi7NfCDY2j2WHX4i2YiqL2Y9lLQ6IeCIb" alt="University seminar workshop with Indian life science students taking notes" class="w-full aspect-video object-cover rounded border border-outline-variant" data-stitch-original-src="1fc1ee3f43069c4d===../../images/workshop_seminar.jpg">
+              </div>
+              <div class="col-span-6 flex flex-col gap-sm">
+                <div class="flex items-center gap-md">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Sample Workshop</span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-deep-navy bg-sage-green px-sm py-0.5 rounded-sm">Registration Open</span>
+                </div>
+                <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                  Applied Quality Control &amp; Microbiological Testing in Food Laboratories
+                </h3>
+                <div class="flex flex-wrap items-center gap-lg text-on-surface-variant">
+                  <span class="inline-flex items-center gap-xs font-label text-label-md tabular-nums">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                    Saturday, 24 Jan 2026 · 10:00 AM – 1:00 PM IST
+                  </span>
+                  <span class="inline-flex items-center gap-xs font-label text-label-md">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 10l4.553-2.276A1 1 0 0 1 21 8.618v6.764a1 1 0 0 1-1.447.894L15 14v-4z"></path><rect x="3" y="6" width="12" height="12" rx="2"></rect></svg>
+                    Live Interactive Session
+                  </span>
+                </div>
+              </div>
+              <div class="col-span-3 flex justify-end">
+                <a href="#workshops" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-3 bg-forest-green text-on-forest-green rounded border border-forest-green hover:bg-deep-navy hover:border-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro">
+                  <span data-design-text-token="label-lg" class="font-label text-label-lg">Register Now</span>
+                </a>
+              </div>
+            </article>
+          </div>
+
+          <!-- Polished Empty State -->
+          <div id="workshops-empty-panel" hidden class="border border-outline-variant rounded-lg bg-surface p-2xl flex flex-col items-center text-center gap-md">
+            <div class="w-12 h-12 rounded-lg bg-surface-container border border-outline-variant flex items-center justify-center text-deep-navy">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            <h3 data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">No Upcoming Workshops Currently Scheduled</h3>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant max-w-md">
+              New live sessions in Biotechnology, Food Science, and Bioinformatics are announced periodically. Explore our self-paced sample courses in the meantime.
+            </p>
+            <a href="#featured-courses" class="inline-flex items-center gap-xs font-label text-label-lg text-forest-green hover:text-deep-navy transition-colors duration-micro">
+              <span>Browse Sample Courses</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section G: Certificate Verification (Sage Green Band) -->
+      <section id="verify-certificate" class="bg-sage-green border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl grid grid-cols-12 gap-2xl items-center">
+          <!-- Left: Verification Form -->
+          <div class="col-span-6 flex flex-col gap-lg">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+              Credential Transparency
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+              Learning Achievements You Can Verify
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-sage-green text-pretty">
+              Every BioNutriSphere course completion certificate carries a unique Certificate ID. Enter an ID below to confirm issuance and completion records.
+            </p>
+
+            <form id="cert-verify-form" class="bg-surface-container border border-outline-variant rounded-lg p-lg flex flex-col gap-md">
+              <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-xs">
+                <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Certificate ID</span>
+                <div class="flex items-center gap-sm">
+                  <input id="cert-id-input" type="text" value="BNS-2026-FSQM-0104" placeholder="e.g., BNS-2026-FSQM-0104" class="flex-1 px-md py-3 bg-surface-container text-on-surface placeholder:text-on-surface-variant/60 border border-outline-variant rounded focus:border-deep-navy focus:ring-2 focus:ring-deep-navy/20 focus:outline-none transition-colors duration-micro tabular-nums">
+                  <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-lg py-3 bg-forest-green text-on-forest-green rounded border border-forest-green hover:bg-deep-navy hover:border-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy transition-colors duration-micro shrink-0">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">Verify Certificate</span>
+                  </button>
+                </div>
+                <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                  Try sample ID: <strong class="font-medium text-deep-navy tabular-nums">BNS-2026-FSQM-0104</strong>
+                </span>
+              </label>
+
+              <div id="cert-verify-result" class="p-md rounded bg-secondary-tint border border-forest-green/30 flex items-start gap-sm">
+                <svg class="w-5 h-5 text-forest-green shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path><path d="m9 12 2 2 4-4"></path></svg>
+                <div class="flex flex-col gap-xs">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Sample Verification Result — Valid</span>
+                  <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Issued to Ananya Sharma for Fundamentals of Food Safety &amp; Quality Management (Sample Record).
+                  </span>
+                </div>
+              </div>
+            </form>
+
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              Note: Certificates are issued solely by BioNutriSphere for eligible course completion. They do not imply government recognition, university accreditation, or professional licensing.
+            </p>
+          </div>
+
+          <!-- Right: Sample Certificate Preview -->
+          <div class="col-span-6">
+            <div class="bg-surface-container border border-outline-variant rounded-lg p-xl flex flex-col gap-lg">
+              <div class="flex items-center justify-between border-b border-outline-variant pb-md">
+                <div class="flex items-center gap-sm">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">BioNutriSphere</span>
+                </div>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-on-surface-variant border border-outline-variant px-sm py-1 rounded-sm">
+                  Sample Certificate
+                </span>
+              </div>
+              <div class="flex flex-col gap-sm py-md">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+                  Certificate of Course Completion
+                </span>
+                <p data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-navy">
+                  Ananya Sharma
+                </p>
+                <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant text-balance">
+                  has successfully completed the structured learning modules and assessment for
+                </p>
+                <p data-design-text-token="title-lg" class="font-headline text-title-lg text-deep-navy">
+                  Fundamentals of Food Safety &amp; Quality Management
+                </p>
+              </div>
+              <div class="pt-md border-t border-outline-variant grid grid-cols-2 gap-md">
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Completion Date</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy tabular-nums">12 March 2026</span>
+                </div>
+                <div class="flex flex-col">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sample Certificate ID</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-deep-navy tabular-nums">BNS-2026-FSQM-0104</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section H: Educational Resources -->
+      <section id="resources" class="bg-surface border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl flex flex-col gap-2xl">
+          <div class="flex items-end justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+                Editorial &amp; Study Guides
+              </span>
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+                Insights for Curious Minds
+              </h2>
+            </div>
+            <a href="#resources" class="inline-flex items-center gap-xs font-label text-label-lg text-forest-green hover:text-deep-navy transition-colors duration-micro">
+              <span data-design-text-token="label-lg">Explore All Articles</span>
+              <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+            </a>
+          </div>
+
+          <!-- Editorial Asymmetric Layout: 1 Lead Article + 2 Stacked Articles -->
+          <div class="grid grid-cols-12 gap-xl">
+            <!-- Lead Article -->
+            <article class="col-span-6 bg-surface-container border border-outline-variant rounded-lg overflow-hidden flex flex-col">
+              <div class="aspect-video w-full overflow-hidden bg-sage-green">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDNpRIkFsbaoADQWViyPV09PmobxbTur8JREiS13TIn0G_mXg6gU1TKz5nzM9XGiTp50fB0SNT8nl8XOKaCtDv6WiemuZ55-iBwHtmsFpEfMq57vnKJQKoqgBvnigOnWSodfGSVHRmccqFij2o06GtLwBlL7fN-PPhJACGMPm9Wmybmv_Q5R4sgJ5lCKUOH996VZ6DlNk_ifJXT3DHiGjvDiKhI28_zWZC8_HgLEfdxuuvaUDWv61S3qq4" alt="Modern life science laboratory bench with optical microscopes in soft morning light" class="w-full h-full object-cover" data-stitch-original-src="3c63fc52a1b35882===../../images/article_careers.jpg">
+              </div>
+              <div class="p-lg flex flex-col gap-md flex-1 justify-between">
+                <div class="flex flex-col gap-sm">
+                  <div class="flex items-center gap-md text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Life Science Careers</span>
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm tabular-nums">10 Dec 2026 · 6 min read</span>
+                  </div>
+                  <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-deep-navy">
+                    Transitioning from University Biology to Quality Assurance &amp; Regulatory Roles
+                  </h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">
+                    A practical breakdown of documentation standards, laboratory compliance habits, and foundational skills valued in food and biopharma teams.
+                  </p>
+                </div>
+                <a href="#resources" class="inline-flex items-center gap-xs font-label text-label-lg text-forest-green hover:text-deep-navy transition-colors duration-micro">
+                  <span>Read Article</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg>
+                </a>
+              </div>
+            </article>
+
+            <!-- 2 Secondary Articles -->
+            <div class="col-span-6 flex flex-col gap-lg justify-between">
+              <article class="bg-surface-container border border-outline-variant rounded-lg p-md grid grid-cols-12 gap-md items-center flex-1">
+                <div class="col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAkJBwgC-_1rEpCZ6mGQMdpNQeBG6yucCORj0iAIFolkk5Fl5jZ7CI1sA5vh3WYZ-eFwnvG1hU8qbMSYO1EHyjG1hNgiycIyiJptaznNudSjJmNVDGXQakqtlWwqjgO4VRIuj9hJBvY5z3HWjUYWNSv3y1Y213IbGti0TwxBeIYZOSDbGRhWXb-2NzV--6CFJGFbJTjpedmx8JanjPwydbZDcIwV54xzYhThAp8I5i_oYHU2qQrLNgr9KgZY3Vr0Q" alt="Precision optical microscope and prepared glass slides on a clean laboratory table" class="w-full aspect-video object-cover rounded border border-outline-variant" data-stitch-original-src="f05f83e2feb84651===../../images/article_microbiology.jpg">
+                </div>
+                <div class="col-span-7 flex flex-col gap-xs">
+                  <div class="flex items-center gap-sm text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Microbiology &amp; Lab Practice</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">
+                    Aseptic Technique Checklist for Undergraduate Research Labs
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    Core habits that prevent culture contamination and improve experimental reproducibility.
+                  </p>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums pt-xs">02 Dec 2026 · 5 min read</span>
+                </div>
+              </article>
+
+              <article class="bg-surface-container border border-outline-variant rounded-lg p-md grid grid-cols-12 gap-md items-center flex-1">
+                <div class="col-span-5">
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrCR3cRlYqH3E8-Y6MsIPPfp9wnuHNmAYzfuFBW4-vbUraxHEGHPj3tDrMItlffS3QyHlVzt1HcAwlnm8Zp30N_9JBl8zbgZcGwdqXHapaHpe0Tla9SWdTajDBFWv9WT01hHObGFRLoZV-JGTpnoPFD57awL0eMfu3nUlHEDOtVhpgb5xbQwWnbxejwDqWXKX9HBevVlr7j1_JI1ctN-9BuEeJv5Oy0FQjNMz6azJsNbkiuC4xA7WkKUkoJRTHlFJ-kZl9c" alt="Open scientific research notebook with neat handwritten notes and laboratory glassware" class="w-full aspect-video object-cover rounded border border-outline-variant" data-stitch-original-src="24d81fa80510fff3===../../images/article_research_methods.jpg">
+                </div>
+                <div class="col-span-7 flex flex-col gap-xs">
+                  <div class="flex items-center gap-sm text-on-surface-variant">
+                    <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">Research Methodology</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">
+                    Structuring Experimental Data Before Running Statistical Tests
+                  </h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+                    How clean variable naming and tidy spreadsheets save hours during thesis analysis.
+                  </p>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums pt-xs">21 Nov 2026 · 7 min read</span>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section I: Frequently Asked Questions -->
+      <section id="faq" class="bg-surface-container border-b border-outline-variant">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl grid grid-cols-12 gap-2xl">
+          <div class="col-span-4 flex flex-col gap-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm uppercase tracking-wider text-forest-green">
+              Clarity &amp; Support
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-deep-navy">
+              Frequently Asked Questions
+            </h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+              Clear answers about eligibility, course format, assessments, and certificate verification.
+            </p>
+          </div>
+
+          <div class="col-span-8">
+            <div data-component-id="accordion-group" data-component-type="accordion" data-component-variant="group" class="border border-outline-variant rounded-lg px-lg divide-y divide-outline-variant bg-surface">
+              <details open class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Who can join the courses?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Undergraduate and postgraduate students, recent graduates, aspiring researchers, and early-career professionals in biotechnology, food science, microbiology, pharmacy, and allied life sciences.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">How are courses delivered?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Courses combine structured self-paced modules, curated scientific readings, practical case exercises, and scheduled live interactive workshops.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">Are assessments included?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Yes. Eligible courses include module quizzes or applied case assessments to verify understanding before a completion certificate is issued.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">How are certificates issued?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Upon completing all required modules and passing the course assessment, learners receive a digital BioNutriSphere Course Completion Certificate with a unique Certificate ID.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">How can certificates be verified?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Anyone can enter the Certificate ID on our Certificate Verification page to confirm the recipient&#39;s name, course title, completion date, and verification status.
+                  </p>
+                </div>
+              </details>
+
+              <details class="group py-md">
+                <summary class="flex items-center justify-between gap-md py-sm cursor-pointer list-none select-none focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-deep-navy rounded">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">How can students contact the team?</span>
+                  <svg class="w-5 h-5 text-on-surface-variant transition-transform duration-component group-open:rotate-180 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>
+                </summary>
+                <div class="pt-xs pb-sm pr-xl">
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">
+                    Learners can reach the BioNutriSphere team directly through the official Contact page for course inquiries, workshop questions, or certificate support.
+                  </p>
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section J: Final CTA -->
+      <section class="bg-deep-navy text-on-deep-navy">
+        <div class="max-w-[1280px] mx-auto px-xl py-3xl grid grid-cols-12 gap-xl items-center">
+          <div class="col-span-8 flex flex-col gap-md">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-deep-navy text-balance">
+              Take the Next Step in Your Scientific Learning Journey.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-sage-green max-w-2xl">
+              Explore structured learning programs across Biotechnology, Food Science, Microbiology, and Bioinformatics, or reach out with questions.
+            </p>
+          </div>
+          <div class="col-span-4 flex items-center justify-end gap-md">
+            <a href="#featured-courses" class="inline-flex items-center justify-center px-lg py-3 bg-forest-green text-on-forest-green rounded border border-forest-green hover:bg-surface-container hover:text-deep-navy hover:border-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-container transition-colors duration-micro">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Explore Learning Programs</span>
+            </a>
+            <a href="#footer" class="inline-flex items-center justify-center px-lg py-3 bg-transparent text-on-deep-navy rounded border border-sage-green/60 hover:bg-sage-green hover:text-deep-navy focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-surface-container transition-colors duration-micro">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Contact Us</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Section K: Multi-Column Footer -->
+    <footer id="footer" class="bg-surface-container border-t border-outline-variant">
+      <div class="max-w-[1280px] mx-auto px-xl py-2xl flex flex-col gap-2xl">
+        <div class="grid grid-cols-12 gap-xl">
+          <!-- Brand Column -->
+          <div class="col-span-4 flex flex-col gap-md">
+            <div class="flex items-center gap-sm">
+              <svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+                <rect width="32" height="32" rx="8" fill="#102A43"></rect>
+                <path d="M16 7C11.5817 7 8 10.5817 8 15C8 19.4183 11.5817 23 16 23C20.4183 23 24 19.4183 24 15" stroke="#DDE9E2" stroke-width="1.75" stroke-linecap="round"></path>
+                <path d="M16 10.5C18.4853 10.5 20.5 12.5147 20.5 15C20.5 17.4853 18.4853 19.5 16 19.5C13.5147 19.5 11.5 17.4853 11.5 15C11.5 12.5147 13.5147 10.5 16 10.5Z" stroke="#176B52" stroke-width="2"></path>
+              </svg>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-deep-navy">BioNutriSphere</span>
+            </div>
+            <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant max-w-xs">
+              Learn. Explore. Grow. An independent educational and skill development platform for life science students and early-career professionals.
+            </p>
+          </div>
+
+          <!-- Explore -->
+          <div class="col-span-2 flex flex-col gap-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Explore</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+              <li><a href="#top" class="hover:text-deep-navy">Home</a></li>
+              <li><a href="#about" class="hover:text-deep-navy">About Us</a></li>
+              <li><a href="#workshops" class="hover:text-deep-navy">Workshops</a></li>
+              <li><a href="#verify-certificate" class="hover:text-deep-navy">Verify Certificate</a></li>
+            </ul>
+          </div>
+
+          <!-- Learning Programs -->
+          <div class="col-span-2 flex flex-col gap-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Learning Programs</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+              <li><a href="#disciplines" class="hover:text-deep-navy">Biotechnology</a></li>
+              <li><a href="#disciplines" class="hover:text-deep-navy">Food Science</a></li>
+              <li><a href="#disciplines" class="hover:text-deep-navy">Microbiology</a></li>
+              <li><a href="#disciplines" class="hover:text-deep-navy">Bioinformatics</a></li>
+            </ul>
+          </div>
+
+          <!-- Student Resources -->
+          <div class="col-span-2 flex flex-col gap-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Student Resources</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+              <li><a href="#resources" class="hover:text-deep-navy">Editorial Articles</a></li>
+              <li><a href="#learning-journey" class="hover:text-deep-navy">Learning Structure</a></li>
+              <li><a href="#faq" class="hover:text-deep-navy">FAQs</a></li>
+              <li><a href="#signin" class="hover:text-deep-navy">Student Sign In</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact & Social -->
+          <div class="col-span-2 flex flex-col gap-sm">
+            <h3 data-design-text-token="label-md" class="font-label text-label-md text-deep-navy">Contact</h3>
+            <ul class="flex flex-col gap-xs font-body text-body-sm text-on-surface-variant">
+              <li><a href="#footer" class="hover:text-deep-navy">Official Contact Form</a></li>
+              <li><a href="#footer" class="hover:text-deep-navy">LinkedIn</a></li>
+              <li><a href="#footer" class="hover:text-deep-navy">YouTube</a></li>
+              <li><a href="#footer" class="hover:text-deep-navy">Instagram</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- Legal & Independent Initiative Disclosure -->
+        <div class="pt-lg border-t border-outline-variant flex flex-col gap-md">
+          <div class="flex flex-wrap items-center justify-between gap-md">
+            <div class="flex flex-wrap items-center gap-lg font-body text-body-sm text-on-surface-variant">
+              <a href="#footer" class="hover:text-deep-navy">Privacy Policy</a>
+              <a href="#footer" class="hover:text-deep-navy">Terms and Conditions</a>
+              <a href="#footer" class="hover:text-deep-navy">Certificate Policy</a>
+              <a href="#footer" class="hover:text-deep-navy">Refund Policy</a>
+              <a href="#footer" class="hover:text-deep-navy">Disclaimer</a>
+            </div>
+            <span data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+              © 2026 BioNutriSphere. All rights reserved.
+            </span>
+          </div>
+          <p data-design-text-token="body-sm" class="font-body text-body-sm text-on-surface-variant">
+            BioNutriSphere is an independent educational initiative. Sample courses, workshops, and certificate records shown on this page are illustrative. Documentary photographs are used for editorial context and do not represent BioNutriSphere&#39;s actual facilities or faculty.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    // Courses dropdown toggle
+    const coursesBtn = document.getElementById('courses-menu-btn');
+    const coursesDropdown = document.getElementById('courses-dropdown');
+    if (coursesBtn && coursesDropdown) {
+      coursesBtn.addEventListener('click', () => {
+        const isOpen = !coursesDropdown.hidden;
+        coursesDropdown.hidden = isOpen;
+        coursesBtn.setAttribute('aria-expanded', String(!isOpen));
+      });
+      document.addEventListener('click', (e) => {
+        if (!coursesBtn.contains(e.target) && !coursesDropdown.contains(e.target)) {
+          coursesDropdown.hidden = true;
+          coursesBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+
+    // Workshop scheduled vs empty state preview toggle
+    const tabScheduled = document.getElementById('tab-workshops-scheduled');
+    const tabEmpty = document.getElementById('tab-workshops-empty');
+    const panelScheduled = document.getElementById('workshops-scheduled-panel');
+    const panelEmpty = document.getElementById('workshops-empty-panel');
+    if (tabScheduled && tabEmpty && panelScheduled && panelEmpty) {
+      tabScheduled.addEventListener('click', () => {
+        panelScheduled.hidden = false;
+        panelEmpty.hidden = true;
+        tabScheduled.setAttribute('aria-selected', 'true');
+        tabEmpty.setAttribute('aria-selected', 'false');
+        tabScheduled.className = 'px-md py-1.5 rounded-sm bg-surface-container text-deep-navy border border-outline-variant font-label text-label-md';
+        tabEmpty.className = 'px-md py-1.5 rounded-sm text-on-surface-variant hover:text-deep-navy font-label text-label-md';
+      });
+      tabEmpty.addEventListener('click', () => {
+        panelScheduled.hidden = true;
+        panelEmpty.hidden = false;
+        tabScheduled.setAttribute('aria-selected', 'false');
+        tabEmpty.setAttribute('aria-selected', 'true');
+        tabEmpty.className = 'px-md py-1.5 rounded-sm bg-surface-container text-deep-navy border border-outline-variant font-label text-label-md';
+        tabScheduled.className = 'px-md py-1.5 rounded-sm text-on-surface-variant hover:text-deep-navy font-label text-label-md';
+      });
+    }
+
+    // Certificate Verification interactive demo
+    const certForm = document.getElementById('cert-verify-form');
+    const certInput = document.getElementById('cert-id-input');
+    const certResult = document.getElementById('cert-verify-result');
+    if (certForm && certInput && certResult) {
+      certForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        const val = certInput.value.trim().toUpperCase();
+        if (val === 'BNS-2026-FSQM-0104') {
+          certResult.className = 'p-md rounded bg-secondary-tint border border-forest-green/30 flex items-start gap-sm';
+          certResult.innerHTML = '<svg class="w-5 h-5 text-forest-green shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg><div class="flex flex-col gap-xs"><span class="font-label text-label-md text-deep-navy">Sample Verification Result — Valid</span><span class="font-body text-body-sm text-on-surface-variant">Issued to Ananya Sharma for Fundamentals of Food Safety &amp; Quality Management (Sample Record).</span></div>';
+        } else {
+          certResult.className = 'p-md rounded bg-error-container border border-error/30 flex items-start gap-sm';
+          certResult.innerHTML = '<svg class="w-5 h-5 text-error shrink-0 mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg><div class="flex flex-col gap-xs"><span class="font-label text-label-md text-on-error-container">Certificate Not Found</span><span class="font-body text-body-sm text-on-error-container">No matching record was found for that ID. Try the sample ID BNS-2026-FSQM-0104.</span></div>';
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

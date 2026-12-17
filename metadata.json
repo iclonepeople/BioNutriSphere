@@ -1,0 +1,6 @@
+{
+  "name": "BioNutriSphere — Life Science Education",
+  "description": "Independent life science education and skill development platform offering structured courses, live workshops, study guides, and verifiable certificates across Biotechnology, Food Science, Microbiology, and Bioinformatics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

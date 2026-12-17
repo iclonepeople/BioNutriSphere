@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deep-navy: #102A43;
+  --color-on-deep-navy: #FFFFFF;
+  --color-forest-green: #176B52;
+  --color-on-forest-green: #FFFFFF;
+  --color-warm-ivory: #F8F9F5;
+  --color-pure-white: #FFFFFF;
+  --color-dark-charcoal: #172522;
+  --color-sage-green: #DDE9E2;
+  --color-on-sage-green: #172522;
+
+  --color-primary: #102A43;
+  --color-on-primary: #FFFFFF;
+  --color-secondary: #176B52;
+  --color-on-secondary: #FFFFFF;
+  --color-surface: #F8F9F5;
+  --color-on-surface: #172522;
+  --color-surface-container: #FFFFFF;
+  --color-on-surface-container: #172522;
+  --color-surface-muted: #DDE9E2;
+  --color-on-surface-muted: #172522;
+  --color-on-surface-variant: #3E4944;
+  --color-outline: #6E7A74;
+  --color-outline-variant: #BDC9C3;
+  --color-primary-tint: #E9F1FF;
+  --color-on-primary-tint: #011D35;
+  --color-secondary-tint: #E8F4EC;
+  --color-on-secondary-tint: #002116;
+  --color-error: #BA1A1A;
+  --color-on-error: #FFFFFF;
+  --color-error-container: #FFDAD6;
+  --color-on-error-container: #410002;
+
+  --font-display: var(--font-manrope), sans-serif;
+  --font-headline: var(--font-manrope), sans-serif;
+  --font-title: var(--font-manrope), sans-serif;
+  --font-body: var(--font-dm-sans), sans-serif;
+  --font-label: var(--font-dm-sans), sans-serif;
+
+  --ease-micro: cubic-bezier(0.2, 0, 0, 1);
+  --ease-component: cubic-bezier(0.2, 0, 0, 1);
+  --ease-section-reveal: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
